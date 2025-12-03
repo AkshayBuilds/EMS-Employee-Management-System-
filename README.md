@@ -1,16 +1,65 @@
-# React + Vite
+# Employee Management System (EMS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Employee Management System** built with **React** and **LocalStorage**.  
+This app allows **Admin** and **Employees** to log in, manage tasks, and track task status like **Active, Completed, and Failed**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+### 👨‍💼 Admin Panel
+- Admin login
+- View list of all employees
+- Create / assign new tasks to employees
+- See all tasks with status:
+  - Active
+  - Completed
+  - Failed
+- View tasks employee-wise
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 👨‍💻 Employee Panel
+- Employee login
+- See assigned tasks on Employee Dashboard
+- Mark tasks as:
+  - Completed
+  - Failed
+- View own task history / current active tasks
 
-## Expanding the ESLint configuration
+### 💾 Data Storage (LocalStorage)
+- No backend or database, everything is stored in **LocalStorage**
+- Employees list, tasks list, and task status are persisted in the browser
+- On page refresh, data remains intact (until LocalStorage is cleared)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** React (⚛️)
+- **State Management:** React hooks (`useState`, `useEffect`, etc.)
+- **Storage:** `window.localStorage`
+- **Styling:** Tailwind CSS
+- **Build Tool:** Vite
+
+---
+
+Admin Login: 
+E-Mail: admin@gmail.com
+pass : 123
+
+employee Login:
+
+E-mail: e@e.com  
+pass: 123
+
+
+E-mail: employee2@example.com
+pass: 123
+
+E-mail: employee3@example.com
+pass: 123
+
+E-mail: employee4@example.com
+pass: 123
+
+E-mail: employee5@example.com
+pass: 123
